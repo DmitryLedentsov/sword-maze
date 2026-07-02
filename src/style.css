@@ -1,0 +1,32 @@
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  cursor: crosshair;
+}
+#hud {
+  position: fixed;
+  left: 14px;
+  top: 12px;
+  padding: 10px 12px;
+  background: rgba(4,8,18,0.72);
+  border: 1px solid rgba(190,210,255,0.24);
+  color: #e8efff;
+  font-size: 12px;
+  line-height: 1.45;
+  user-select: none;
+  pointer-events: none;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.32); backdrop-filter: blur(6px);
+}
+#status {
+  margin-top: 5px;
+  opacity: .78;
+}
